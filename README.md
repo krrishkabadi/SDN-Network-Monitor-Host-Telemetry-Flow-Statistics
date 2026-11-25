@@ -61,7 +61,7 @@ Open **three terminals** in the project folder.
 
 **Terminal 1: SDN controller**
 ```bash
-ryu-manager SDN_Controller.py
+~/ryuenv/bin/ryu-manager SDN_Controller.py 2>&1 | tee controller_output.log
 ```
 
 **Terminal 2: network, agents and monitoring server**
