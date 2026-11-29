@@ -102,6 +102,24 @@ Wait a few seconds until the dashboard shows `SDN stats: live` and the hosts sho
 
 Thresholds are defined in `config.py`.
 
+## Limitations and Future Enhancements
+
+### Current Limitations
+
+- Historical measurements currently use synthetic sample data.
+- The topology is a simulated network built using Mininet.
+- Monitoring depends on UDP telemetry and the availability of the Ryu controller.
+- The system detects congestion and raises alerts but does not automatically shape traffic or change flow priorities.
+- Performance may vary depending on the underlying system resources.
+
+### Future Enhancements
+
+- Integrate adaptive traffic shaping and bandwidth allocation.
+- Introduce automatic flow prioritisation based on traffic conditions.
+- Develop a graphical web-based monitoring dashboard.
+- Use real network traffic to continuously improve anomaly detection.
+- Extend monitoring to larger and more complex network topologies.
+
 ## Demo
 
 At the `mininet>` prompt:
